@@ -36,7 +36,6 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
 <!-- GIF de programación -->
 <img align="right" alt="Coding" width="400" src="https://github.com/supravatm/supravatm/blob/main/src/code.gif">
 
-<br><br>
 
 <img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
 
