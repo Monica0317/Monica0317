@@ -42,7 +42,7 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
 
 ## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mi***
 
-- 🎓 Estudiante de **Ingeniería Informática – Octavo semestre**
+- 🎓 Estudiante de **Ingeniería Informática**
 - 💻 Junior **Frontend Developer**
 - 🌍 Ubicación: **Cali, Valle del Cauca**
 - ☁️ Certificada en **Google Cloud Computing Foundations**
