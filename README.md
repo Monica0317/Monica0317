@@ -67,9 +67,9 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
   - Reportes y estadísticas por criterio y resultado de aprendizaje.
 - Visualización de resultados mediante gráficas y exportación de reportes a **PDF y Excel**.
 
-\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">
-&#x20; \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)">
-\</a>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</a>
 
 ### ⚜️ KNUT – Plataforma de gestión para grupos scouts
 
@@ -85,9 +85,9 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
   - Priorización y documentación de funcionalidades.
   - Coordinación con el equipo de desarrollo para definir las necesidades del sistema.
 
-\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">
-&#x20; \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)">
-\</a>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</a>
 
 ### 🐶 DOG-Tracker – Sistema de localización de mascotas
 
@@ -101,8 +101,9 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
   - Rutas protegidas mediante Context API.
   - Historial de recorridos con filtros por fecha y ubicación.
   - Perfil de usuario y diseño responsivo.
-
-\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">   \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)"> \</a>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+</a>
 
 ### 🤖 Spartans AI – Sistema RAG para análisis de archivos
 
