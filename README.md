@@ -54,39 +54,69 @@ Apasionada por el desarrollo web, la tecnología y la creación de soluciones di
 
 ## 🚀 Experiencia en Proyectos
 
-### 🐶 DOG-Tracker – Sistema de localización de mascotas  
-📍 **UAO – Cali** | 🗓️ Junio 2024 – Diciembre 2024  
-- Plataforma web en **React + Vite y Bootstrap**
-- App móvil en **React Native**
-- Integración con **Firebase Realtime Database**
-- Funciones de:
-  - Registro de mascotas  
-  - Ubicación en tiempo real  
-  - Historial de movimientos  
-  - Consejos de cuidado  
+### 📊 ABET Eval – Sistema de evaluación por criterios ABET (Trabajo de grado)
 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</a>
+📍 **Universidad Autónoma de Occidente – Cali** | 🗓️ Agosto 2026 – Noviembre 2026
 
-### ✅ Sistema de Auditorías con estándares de calidad  
-📍 **UAO – Cali** | 🗓️ Enero 2025 – Junio 2025  
-- Gestión de:
-  - Auditorías internas y externas  
-  - Planes de acción  
-  - Autoevaluaciones  
-- Enfoque en **cumplimiento normativo empresarial**
+- Desarrollo frontend de una plataforma web para la evaluación de Student Outcomes ABET.
+- Tecnologías: **React 18, TypeScript, Vite, Tailwind CSS y Docker**.
+- Implementación de interfaces para la gestión de:
+  - Cursos, secciones y estudiantes.
+  - Rúbricas y criterios del catálogo ABET.
+  - Evaluaciones individuales y grupales.
+  - Reportes y estadísticas por criterio y resultado de aprendizaje.
+- Visualización de resultados mediante gráficas y exportación de reportes a **PDF y Excel**.
 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</a>
+\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">
+&#x20; \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)">
+\</a>
 
-### 🤖 Sistema RAG para procesamiento de archivos  
-📍 **UAO – Cali** | 🗓️ Enero 2024 – Junio 2024  
-- Backend en **FastAPI (Python)**
-- Integración con **OpenAI API + ChromaDB**
-- Interfaz web en **HTML, CSS y JavaScript**
-- Recuperación inteligente de información
+### ⚜️ KNUT – Plataforma de gestión para grupos scouts
+
+📍 **Universidad Autónoma de Occidente – Cali** | 🗓️ Agosto 2025 – Noviembre 2025
+
+- Participación en el desarrollo frontend de una plataforma web para la gestión de miembros y actividades scouts, trabajando colaborativamente con un equipo de desarrollo.
+- Tecnologías: **React 18, shadcn/ui y React Hook Form**.
+- Contribución principalmente en el módulo de:
+  - Gestión de miembros.
+  - Registro y administración de solicitudes.
+- Participación en el rol de **Product Owner (gestión de requerimientos)**:
+  - Levantamiento de requerimientos.
+  - Priorización y documentación de funcionalidades.
+  - Coordinación con el equipo de desarrollo para definir las necesidades del sistema.
+
+\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">
+&#x20; \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)">
+\</a>
+
+### 🐶 DOG-Tracker – Sistema de localización de mascotas
+
+📍 **Universidad Autónoma de Occidente – Cali** | 🗓️ Junio 2024 – Diciembre 2024
+
+- Participación en el desarrollo de una aplicación web para visualizar la ubicación de mascotas en tiempo real, sincronizada con una aplicación móvil.
+- Tecnologías: **React 18, Vite, Bootstrap, React Leaflet, Recharts, Firebase y React Native**.
+- Implementación de funcionalidades como:
+  - Mapa interactivo con ubicación en tiempo real.
+  - Autenticación de usuarios con Firebase.
+  - Rutas protegidas mediante Context API.
+  - Historial de recorridos con filtros por fecha y ubicación.
+  - Perfil de usuario y diseño responsivo.
+
+\<a href="[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)">   \<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)"> \</a>
+
+### 🤖 Spartans AI – Sistema RAG para análisis de archivos
+
+📍 **Universidad Autónoma de Occidente – Cali** | 🗓️ Enero 2024 – Junio 2024
+
+- Participación en el desarrollo frontend de un sistema RAG para cargar, procesar y consultar documentos mediante inteligencia artificial.
+- Tecnologías: **HTML5, CSS3, JavaScript, FastAPI, API de OpenAI y ChromaDB**.
+- Desarrollo de interfaces para:
+  - Página de presentación del sistema.
+  - Carga de documentos en formatos PDF, Word y otros.
+  - Chat interactivo para realizar consultas sobre los archivos.
+  - Visualización de respuestas generadas mediante la API de OpenAI.
+- Enfoque en la usabilidad y experiencia de usuario.
+
 
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
