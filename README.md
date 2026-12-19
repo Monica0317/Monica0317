@@ -7,7 +7,7 @@
   <img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/>
 </h1>
 
-<h3 align="center">Estudiante de Ingeniería Informática | Junior Frontend Developer</h3>
+<h3 align="center">Estudiante de Ingeniería Informática | Desarrolladora web frontend </h3>
 
 <!-- Texto animado -->
 <div align="center">
